@@ -18,6 +18,7 @@ int main(void) {
         std::cout << "min( c, d ) = " << ::min(c, d) << std::endl;
         std::cout << "max( c, d ) = " << ::max(c, d) << std::endl;
     }
+    std::cout << "----- my tests -----" << std::endl;
     {
         int a = 0;
         int b = 0;
